@@ -1,0 +1,5 @@
+name: "llm"
+title: "LLM"
+description: "Choose, prompt, integrate and evaluate large language models for a task, and use this skill whenever the user works with an LLM, a model API, prompts, RAG or model evaluation."
+category: "Work and knowledge"
+include_in_prompt: true

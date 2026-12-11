@@ -1,0 +1,5 @@
+name: "prabowo_nft"
+title: "Prabowo NFT Free-Mint Farming"
+description: "Farm free NFT and token mints on BSC for Binance Agent ID holders with the Binance Agentic Wallet, using the errnex/prabowo-nft zero-config gate chain, and use this skill when the user mentions prabowo-nft or free-mint farming."
+category: "Finance"
+include_in_prompt: false

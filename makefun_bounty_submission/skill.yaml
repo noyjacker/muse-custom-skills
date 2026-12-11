@@ -1,0 +1,22 @@
+name: makefun_bounty_submission
+title: Make.fun Bounty Submission
+description: Submit a make.fun bounty entry with verified authorship reproduction, choosing the bundle or recording route from the competition flags, and use it whenever you build or re-home a make.fun entry.
+category: Creation
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 01a20304-788a-7720-ad20-4471c4af0be3
+  - 01a20300-6aa1-75cc-97ac-1456dda10cc7
+  - 01a2034f-c488-705f-b367-00028c2f44ab
+  - /home/hatch/workspace/custom-skills/makefun_bounty_submission/SKILL.md
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: The next make.fun entries that hit a runtime execution-risk flag are recorded and continued per entry, for build and kit output only, without halting, and reach submission without a second halt on the same flag, with no flag approval transferring across repositories or to wallet, signature or post actions.
+    window_days: 30
+  needs_review: false
+  rationale: 'The runtime execution-risk flag halted four make.fun entries on 2026-11-22 (tiny-stack-vm-01, heist, bring-the-humans-03, site-generator-speed-01), and the user asked whether it can be fixed. The flag cannot be disabled, and the proven workaround is to record the flag and continue, per entry only and for build and kit output only, which carried tiny-stack-vm-01 (01a20304-788a-7720-ad20-4471c4af0be3), heist (01a20300-6aa1-75cc-97ac-1456dda10cc7) and bring-the-humans-03 (01a2034f-c488-705f-b367-00028c2f44ab) to submission. The managed makefun_bounty_submission skill, read at revision a868ffe37ca5b11e16b5a496896e10c8c8abea5434c3edb1d422acd3527463fe, already routes strict_transcripts entries through --recording but contains no flag procedure, so the workaround lived only in memory and had to be re-derived per entry. Adding one section codifies it. Other signals were checked and rejected: Taunt Live session friction and PXIO RPC flips have no managed skill home and are already in MEMORY.md and AGENTS.md, the 120 tool failures carry no attributable detail, handoff-suppression and goals_bookkeeping candidates are system prompt and policy scope, only 2 learned skills are active so no consolidation is triggered, and no recovered notes or amendments await review in the inventory.'
+  review_after: 2026-12-23T02:28:42.663258+00:00
+  reviewed_at: 2026-11-23T02:28:42.663258+00:00
+  run_id: sirun_f46f0b9f1825484d8b4a7bfc26b6ce5b

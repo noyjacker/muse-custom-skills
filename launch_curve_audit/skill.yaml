@@ -1,0 +1,5 @@
+name: "launch_curve_audit"
+title: "Launch Curve Audit"
+description: "Audit a token launch curve on BSC — bonding curve or tranche IEO, Agent-ID/allowlist gating, escrowed bids, graduation into a pool, coupled off-chain emissions. Models the price path, runs lifecycle invariants, prices the adversarial order book, and returns a ship/hold/block verdict. Use when the user asks to audit a launch, bonding curve, or IEO on BSC before it opens or before investing."
+category: "Finance"
+include_in_prompt: false
