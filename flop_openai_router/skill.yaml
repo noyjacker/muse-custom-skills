@@ -1,0 +1,5 @@
+name: "flop_openai_router"
+title: "FLOP OpenAI Router"
+description: "Run joachimber's flop-openai-router: a local OpenAI-compatible server that routes chat completions directly to FLOP Testnet miners and settles on-chain, usable with the 1 FLOP initial faucet grant; includes voucher checks via flopmesh.com and strict one-wallet, capped-spend rules for this workspace."
+category: "Finance"
+include_in_prompt: false

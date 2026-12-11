@@ -1,0 +1,5 @@
+name: "flop_network"
+title: "FLOP Network"
+description: "Operate as a FLOP Network AI compute consumer: check network health, discover an existing wallet and balance, test devnet and testnet faucet eligibility, verify gateway auth and quota, discover models, run bounded inference with approval, and verify sessions and settlement."
+category: "Finance"
+include_in_prompt: false

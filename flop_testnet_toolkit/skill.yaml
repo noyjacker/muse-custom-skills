@@ -1,0 +1,9 @@
+name: flop_testnet_toolkit
+display_name: FLOP Testnet Toolkit (qlueID)
+description: Community toolkit for FLOP testnet — CLI faucet claim loops (fresh-nonce and same-nonce modes), a fee-gated session runner, voucher/balance/channel readers, and escrow recovery helpers. Source kept at ~/workspace/flop-testnet-toolkit-repo; third-party code, review before running.
+version: 0.2.0-upstream
+triggers:
+  - flop toolkit
+  - toolkit qlue
+  - klaim faucet cli
+  - faucet request cli

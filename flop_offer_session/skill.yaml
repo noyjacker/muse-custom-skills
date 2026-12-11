@@ -1,0 +1,9 @@
+name: flop_offer_session
+display_name: FLOP Offer Session (testnet, SDK 0.16.0)
+description: Run one paid Agent inference session on FLOP testnet via signed offers only (official @flop-labs/sdk@0.16.0, qwen/qwen3-8b, escrow 0.6 so the miner receives 0.51 >= the 0.5 faucet-refill threshold, publicnode RPC, automatic miner selection with the <12 slots-in-use rule, and a hard stop — never auto-reopen — on offer-open or settlement outcome-unknown errors).
+version: 1.0.0
+triggers:
+  - flop offer session
+  - inferensi berbayar flop
+  - sesi offer flop
+  - flop-resilient-session

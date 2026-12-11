@@ -1,0 +1,13 @@
+name: flop-testnet-guide
+version: "1.0.0"
+source: "https://github.com/coinisan/flop-testnet-guide (independent community guide, installed 2026-12-02 at the user's order)"
+entry: SKILL.md
+triggers:
+  - "flop testnet guide"
+  - "coinisan"
+  - "first voucher case study"
+  - "verify flop account"
+  - "operator minimum"
+  - "chain floor"
+  - "fourb"
+tools: []

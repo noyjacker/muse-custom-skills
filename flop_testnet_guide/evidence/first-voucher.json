@@ -1,0 +1,51 @@
+{
+  "schema": "coinisan.flop.public-case-study.v1",
+  "dates": "2026-12-01/2026-12-02",
+  "network": "testnet",
+  "genesis": "0x918abd58fb16306b30ef3886514cfaebffecb4de43e82b6f8ec4795c43cfd800",
+  "runtime": 1014042,
+  "decimals": 18,
+  "agent": "5En7nx4nCjs7LZQkxh2Y3q52DbMvXCWftNP2K13rJsTgtyo6",
+  "voucherAsset": "0x9eeb574d95c5fec6786b691f65a4b78ca519c5241883113a15418f44f7f076ee",
+  "observedActivationBlock": 448897,
+  "starter": {
+    "block": 544347,
+    "transaction": "0x3995c6ca5d546bb86bfa5d779939aad81e03550e0491315cab89582c0b8633b7",
+    "amountRaw": "1000000000000000000"
+  },
+  "failedAttempt": {
+    "miner": "5CuBAL9iwTyt15ZQA61oL9de2wZHzTmyCXTDkUjKhMdEhkvQ",
+    "channel": "0x80659ac53057eda0b3c2a16328b70708fc1e8ed9543983ff3ce02b032fe6f540",
+    "openedBlock": 546157,
+    "escrowRaw": "350000000000000000",
+    "refundBlock": 547366,
+    "refundTx": "0x129ac86e9430ea53962edecebbb9cca779091f1925ce07c528c7328544a295c8",
+    "refundRaw": "350000000000000000",
+    "balanceAfterRaw": "956623885347474696",
+    "voucherRaw": "0",
+    "operatorConfirmedCause": "https://github.com/flop-labs/network/issues/1884#issuecomment-7325817371"
+  },
+  "successfulAttempt": {
+    "miner": "5DenSpYFgFfVEdAdzKmzbUpMVfhpW1mNiNSx3Bo8yUwEZsii",
+    "model": "qwen/qwen3-14b",
+    "worker": "0.1.575",
+    "backend": "0.1.505",
+    "mode": "operator-authorized-force",
+    "openedBlock": 549879,
+    "channel": "0x26713df86f11042dca7c7c675ac0f788cff99734e983d9aea49c77f25c5ef7f5",
+    "escrowRaw": "600000000000000000",
+    "verifiedTurns": 1,
+    "settlementTx": "0xd650a580596658e4b508aae696c1e058f91b4d76bd6385b4fe2ca58cc3675dc3",
+    "finalizedObservationBlock": 550080,
+    "channelState": "Closed",
+    "agentVoucherRaw": "600000000000000000",
+    "freeRaw": "301327862416557254",
+    "operatorTerms": "https://github.com/flop-labs/network/issues/1884#issuecomment-7325744128",
+    "successReport": "https://github.com/flop-labs/network/issues/1884#issuecomment-7326474803"
+  },
+  "refill": {
+    "received": false,
+    "notes": "Normal refill remains subject to live rolling wallet/IP cooldowns, qualifying spend and shared limits."
+  },
+  "provenance": "Curated public transaction identifiers, finalized reads and operator reports from the case study. No private wallet/session state is included."
+}

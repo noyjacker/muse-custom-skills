@@ -1,0 +1,17 @@
+{
+  "name": "coinisan-flop-testnet-guide",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Read-only Testnet account verification for the independent field guide",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "verify": "node scripts/verify-account.mjs",
+    "check": "node --check scripts/verify-account.mjs"
+  },
+  "dependencies": {
+    "@flop-labs/sdk": "^0.14.1"
+  }
+}
