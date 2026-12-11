@@ -1,0 +1,23 @@
+name: autopilot_held_gate_guard
+title: Autopilot Held Gate Guard
+description: Stop an autopilot tick from auto-approving an airdrop gate already held for the user's decision.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - msg 9b105323
+  - msg a3442a78
+  - msg 047506ce
+  - msg 53921e05
+  - msg 2604f034
+  measurement:
+    proxy_metric_id: held_gate_auto_approval_rate
+    success_criterion: Zero autopilot ticks auto-approve a gate already held for a user decision during the window, and every held gate is released only by an explicit user answer naming that gate or quest.
+    window_days: 14
+  needs_review: false
+  rationale: On 2026-12-08 the autopilot tick auto-approved gates that had already been held for a user decision three times. Litex gate 290 was held in msg 9b105323 and then auto-approved by the 10:01 tick before the user answered, per correction msg a3442a78, using the new-domain auto-approve rule; taskon.xyz was allowlisted and the e0 wallet connected, an irreversible step. OFC gate 293 was held for an on-chain claim in msg 047506ce and auto-approved by the 11:51 tick, and OFC gate 312 was auto-approved by the 18:41 tick because the worker only checked the allowlist and never checked the held note, per msg 53921e05. The airdrop-agent skill read in this audit covers exit 10 frozen payloads and human codes but contains no held-marker check before approval, and the earlier gate_fetch_approve hardening only skips domains failing policy, which does not cover allowlist-passing held gates. The managed inventory lists only aidrop_round_check and makefun_bounty_submission, neither of which covers gate approval, so no managed document addresses this. The new skill makes the held-marker check explicit before every tick and every gate approval, and a held gate can only be released by an explicit user answer naming it.
+  review_after: 2026-12-23T02:28:56.107393+00:00
+  reviewed_at: 2026-12-09T02:28:56.107393+00:00
+  run_id: sirun_8d5d3030421e40db995ab990e2342188

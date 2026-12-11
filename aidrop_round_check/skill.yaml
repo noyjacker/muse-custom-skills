@@ -1,0 +1,23 @@
+name: aidrop_round_check
+title: AIDROP Round Check
+description: Verify an AIDROP reward round on chain and report its payout, vault state and next trigger when a scheduled round check runs.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - scheduler_job:aidrop-round3-check
+  - message:assistant-msg-cc6ccbfe-e2a4-d171-fb15-05f59e3e4b28
+  - message:assistant-msg-351972ae-f515-1a29-0319-e424e96838e0
+  - /home/hatch/workspace/cron.d/_archive/aidrop-round3-check__runonce@2026-10-30T23:15:00.md
+  - /home/hatch/MEMORY.md
+  measurement:
+    proxy_metric_id: scheduled_job_success_rate
+    success_criterion: The next scheduled AIDROP round check after install completes on its scheduled run and reports population, winners, amountEach, total, payout completeness, vault margin and next trigger time with no manual re-run
+    window_days: 14
+  needs_review: false
+  rationale: The scheduled aidrop-round3-check failed mid-run and never produced a report, as admitted in the 2026-10-31 chat message and recorded in MEMORY.md. The cause of that interruption is not traced in the evidence, so this proposal does not claim to prevent worker interruption. Separately, the manual recheck the next morning verified round 3 by scanning blocks around the scheduled time for the keeper trigger transaction and reading its receipt logs, because broad eth_getLogs queries are unusable on the available public nodes. The repaired skill now adds the exact filter that made that manual check work, namely the keeper, trigger contract and selector, the RewardRoundStarted topic0 with the round in topic1, the rewards contract and the vault address with its 0.2004 BNB floor, and it limits receipt reads to filtered matches so a future check does not repeat timeout-heavy receipt lookups. The failure notice is scoped to node or query failures while the worker is still running, and the skill states plainly that it does not cover worker interruption, where recovery depends on a fresh recheck after the missing report is noticed. Round 4 is already queued for 2026-10-31 23:00:12 WIB, so the same check will recur immediately. Skill and connector searches found no existing BSC or AIDROP coverage. The deterministic repeated handoff suppression candidates were rejected as policy scope, and the runes watch failures were rejected as an authentication block that no instruction can fix.
+  review_after: 2026-11-14T02:24:45.409370+00:00
+  reviewed_at: 2026-10-31T02:24:45.409370+00:00
+  run_id: sirun_081044d3baf04b5aa89238f8a375f6ca

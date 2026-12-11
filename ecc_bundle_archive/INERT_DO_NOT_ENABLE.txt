@@ -1,0 +1,2 @@
+INERT ARCHIVE - NOT ENABLED, NOT REGISTERED, NOT EXECUTED.
+These ECC bundle parts (agents/commands/rules/contexts/workflows/hooks/scripts/mcp-configs and installer/config files) are archived byte-identical copies only. Hooks are NOT enabled, MCP configs are NOT registered, installers/scripts were NOT run.
