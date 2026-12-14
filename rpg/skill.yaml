@@ -1,0 +1,7 @@
+name: "rpg"
+title: "Rpg"
+description: "Designs RPG progression and combat numbers in any engine: stats with a modifier stack, XP curves, damage formulas, items and equipment (slots, rarity, affixes) and quests. Use for a JRPG or Diablo-style looter, or stats wrong after unequipping. Pair with `save-systems` to save characters and invento"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - rpg

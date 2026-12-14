@@ -1,0 +1,8 @@
+name: "template_cloner"
+title: "Template Cloner"
+description: "- 将一条爆款切片参考视频（.mp4/.mov）、几张小红书/抖音截图，或风格需求描述， 逆向拆解并克隆成符合 AutoClip TemplateSpec v2 契约的动态成片模板包， 完成安全与契约校验、一键热安装到本机 AutoClip，或打包发布到 GitHub Releases catalog.json。 当用户说「克隆这个视频样式」「扒一下这条切片模板」「做一个类似小红书/访谈风格的成片模板」时使用。"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - template-cloner
+  - template cloner

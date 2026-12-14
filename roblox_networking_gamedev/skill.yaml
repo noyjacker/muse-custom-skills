@@ -1,0 +1,7 @@
+name: "roblox_networking_gamedev"
+title: "Roblox Networking Gamedev"
+description: "Roblox client-server networking and anti-exploit: RemoteEvent and RemoteFunction contracts, server authority, rate limits, hit validation and replication. Use when a remote trusts the client, exploiters spam remotes or gain items, or hits register wrongly. Not for Luau basics (`roblox-luau`), saving"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - roblox-networking-gamedev

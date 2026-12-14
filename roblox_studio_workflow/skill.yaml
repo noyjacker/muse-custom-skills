@@ -1,0 +1,7 @@
+name: "roblox_studio_workflow"
+title: "Roblox Studio Workflow"
+description: "Safely edits an existing Roblox place or Rojo project: finds the source of truth and proves changes with the right test mode or Studio MCP (execute_luau). Use when an agent edits a .rbxl or Rojo project, works through Studio MCP tools, or must report what was tested. Not for installing Studio MCP (`"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - roblox-studio-workflow

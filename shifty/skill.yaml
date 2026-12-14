@@ -1,0 +1,8 @@
+name: "shifty"
+title: "Shifty"
+description: "Tiny high-performance TypeScript tweening engine with promises, Tweenable, Scene, easing registry."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - shifty
+  - shifty

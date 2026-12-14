@@ -1,0 +1,7 @@
+name: "threejs_scene_setup"
+title: "Threejs Scene Setup"
+description: "Sets up and debugs a plain three.js r187 game or 3D scene: import maps, Scene, PerspectiveCamera and WebGLRenderer, setAnimationLoop with Timer, resize, OrbitControls and WebGPURenderer. Use on 'Failed to resolve module specifier three', a black canvas or nothing animating. Not for GLB loading (`thr"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - threejs-scene-setup

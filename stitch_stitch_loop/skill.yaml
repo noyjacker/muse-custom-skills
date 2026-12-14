@@ -1,0 +1,5 @@
+name: "stitch_stitch_loop"
+title: "stitch-loop"
+description: "Teaches agents to iteratively build websites using Stitch with an autonomous baton-passing loop pattern"
+category: "Work and knowledge"
+include_in_prompt: true

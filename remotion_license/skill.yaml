@@ -1,0 +1,8 @@
+name: "remotion_license"
+title: "Remotion License"
+description: "Answer Remotion licensing questions, open checkout for a configured license, and manage project members and invitations."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - remotion-license
+  - remotion license

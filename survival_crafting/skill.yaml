@@ -1,0 +1,7 @@
+name: "survival_crafting"
+title: "Survival Crafting"
+description: "Designs survival-crafting loops in any engine: gathering, recipes and tech trees, carry weight, spoilage, hunger and temperature, and base building. Use for a Minecraft-, Valheim- or Don't Starve-like, or crafting that eats materials or needs that feel like chores. Not for RPG equipment stats (`rpg`"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - survival-crafting

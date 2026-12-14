@@ -1,0 +1,7 @@
+name: "roguelike"
+title: "Roguelike"
+description: "Designs run-based roguelikes and roguelites in any engine: run structure, permadeath, meta-progression, seeded and daily runs, turn order and symmetric field of view. Use for NetHack- or Hades-style games, or runs that feel cheap. Pair with `procedural-gen` for dungeon generation and `save-systems` "
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - roguelike

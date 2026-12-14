@@ -1,0 +1,8 @@
+name: "proton"
+title: "Proton"
+description: "Particle engine: emitters, Span, initializers, behaviours, zones, Canvas/DOM/WebGL/Pixi renderers."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - proton
+  - proton

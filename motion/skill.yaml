@@ -1,0 +1,11 @@
+name: "motion"
+title: "Motion"
+description: "React and JavaScript UI animation with Motion 15.0.2 (formerly Framer Motion): motion components, variants, layout animations, AnimatePresence, gestures, scroll-linked motion values, springs, and vanilla animate/scroll/inView APIs."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - motion
+  - framer motion
+  - motion react
+  - layout animation react
+  - animatepresence

@@ -1,0 +1,8 @@
+name: "systematic_debugging"
+title: "Systematic Debugging"
+description: "Use when encountering any bug, test failure, or unexpected behavior, before proposing fixes"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - systematic-debugging
+  - systematic debugging

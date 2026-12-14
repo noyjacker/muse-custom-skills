@@ -1,0 +1,7 @@
+name: "threejs_materials_lighting"
+title: "Threejs Materials Lighting"
+description: "Lights and shades three.js r187 scenes: standard, physical and unlit materials, lights, shadows, HDR environment lighting and tone mapping. Use when a mesh renders black or washed out, shadows are missing or full of acne, or EffectComposer darkens the image. Not for renderer setup (`threejs-scene-se"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - threejs-materials-lighting

@@ -1,0 +1,8 @@
+name: "test_driven_development"
+title: "Test Driven Development"
+description: "Use when implementing any feature or bugfix, before writing implementation code"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - test-driven-development
+  - test driven development

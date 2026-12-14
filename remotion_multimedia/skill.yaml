@@ -1,0 +1,8 @@
+name: "remotion_multimedia"
+title: "Remotion Multimedia"
+description: "Interacting with Mediabunny"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - remotion-multimedia
+  - remotion multimedia

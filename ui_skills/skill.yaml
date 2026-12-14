@@ -1,0 +1,9 @@
+name: "ui_skills"
+title: "UI Skills registry"
+description: "Browse and fetch design-engineering agent skills from ui-skills.com (ibelick) via CLI or MCP; registry repo contains no SKILL.md itself."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - ui-skills
+  - ui skills registry
+  - ibelick skills

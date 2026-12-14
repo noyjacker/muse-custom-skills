@@ -1,0 +1,5 @@
+name: "stitch_extract_design_md"
+title: "stitch::extract-design-md"
+description: ">-"
+category: "Work and knowledge"
+include_in_prompt: true

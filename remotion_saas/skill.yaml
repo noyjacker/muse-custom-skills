@@ -1,0 +1,8 @@
+name: "remotion_saas"
+title: "Remotion Saas"
+description: "Build an app with Remotion"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - remotion-saas
+  - remotion saas

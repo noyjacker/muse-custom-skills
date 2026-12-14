@@ -1,0 +1,5 @@
+name: "minecraft_story"
+title: "Minecraft Story"
+description: "Code-driven Minecraft story videos rendered in Remotion with the Minecraft engine, storyboard-first with numeric staging gates."
+category: "Work and knowledge"
+include_in_prompt: true

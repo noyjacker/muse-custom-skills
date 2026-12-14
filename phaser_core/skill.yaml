@@ -1,0 +1,7 @@
+name: "phaser_core"
+title: "Phaser Core"
+description: "Sets up and debugs Phaser 4 games (and pinned Phaser 3.90): Game config, Scene lifecycle, the loader, scene transitions and Phaser 3 to 4 migration. Use when code imports phaser, or on a black screen, assets undefined in create, or a HUD scene behind the game. Not for colliders (`phaser-arcade-physi"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - phaser-core

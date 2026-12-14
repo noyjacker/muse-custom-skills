@@ -1,0 +1,8 @@
+name: "requesting_code_review"
+title: "Requesting Code Review"
+description: "Use when completing tasks, implementing major features, or before merging to verify work meets requirements"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - requesting-code-review
+  - requesting code review

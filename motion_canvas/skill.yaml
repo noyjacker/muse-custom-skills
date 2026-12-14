@@ -1,0 +1,8 @@
+name: "motion_canvas"
+title: "Motion Canvas"
+description: "TypeScript generator-based vector animation video with signals, 2D components, voice-over sync and preview editor."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - motion-canvas
+  - motion canvas

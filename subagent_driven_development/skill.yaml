@@ -1,0 +1,8 @@
+name: "subagent_driven_development"
+title: "Subagent Driven Development"
+description: "Use when executing implementation plans with independent tasks in the current session"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - subagent-driven-development
+  - subagent driven development

@@ -1,0 +1,8 @@
+name: "ola"
+title: "Ola"
+description: "Real-time number interpolation: set targets, read eased values; cursor-follow and smoothing."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - ola
+  - ola

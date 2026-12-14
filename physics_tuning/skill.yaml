@@ -1,0 +1,7 @@
+name: "physics_tuning"
+title: "Physics Tuning"
+description: "Engine-neutral physics tuning with Godot checks: fixed timestep and interpolation, CCD against tunnelling, damping, solver iterations and collision layer matrices. Use when bodies jitter, fast objects pass through walls or physics feels floaty or wrong. Not for engine physics APIs (`godot-physics`, "
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - physics-tuning

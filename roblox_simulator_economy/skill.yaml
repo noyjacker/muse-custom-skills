@@ -1,0 +1,7 @@
+name: "roblox_simulator_economy"
+title: "Roblox Simulator Economy"
+description: "Roblox simulator, tycoon and idle-game economies in Luau: upgrade cost curves, income per second, rebirth pacing, big-number formatting and paid-egg odds, with a Lune calculator. Use for baseCost or rebirth numbers or unearned currency. Not for DataStores (`roblox-datastores`), remote limits (`roblo"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - roblox-simulator-economy

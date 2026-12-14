@@ -1,0 +1,8 @@
+name: "remotion_studio"
+title: "Remotion Studio"
+description: "Preview a Remotion video"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - remotion-studio
+  - remotion studio

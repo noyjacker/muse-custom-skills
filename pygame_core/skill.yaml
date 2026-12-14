@@ -1,0 +1,7 @@
+name: "pygame_core"
+title: "Pygame Core"
+description: "Builds and debugs 2D games in Python with pygame-ce (imported as pygame): the event-update-draw loop, delta time, Surfaces and Rects, Sprite groups and headless tests. Use when code imports pygame, or a window says not responding, speed differs per PC or pygame and pygame-ce conflict. Not for engine"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - pygame-core

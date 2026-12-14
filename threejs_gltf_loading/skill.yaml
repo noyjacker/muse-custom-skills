@@ -1,0 +1,7 @@
+name: "threejs_gltf_loading"
+title: "Threejs Gltf Loading"
+description: "Loads glTF/GLB models into three.js r187 and plays their animations: GLTFLoader, DRACO, Meshopt and KTX2 decoders, AnimationMixer cross-fades and SkeletonUtils clones. Use when a model is invisible or tiny, decoder files 404, animations never play, or clones share one skeleton. Not for scene setup ("
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - threejs-gltf-loading

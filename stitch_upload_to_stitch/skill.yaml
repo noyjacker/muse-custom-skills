@@ -1,0 +1,5 @@
+name: "stitch_upload_to_stitch"
+title: "stitch::upload-to-stitch"
+description: ">-"
+category: "Work and knowledge"
+include_in_prompt: true

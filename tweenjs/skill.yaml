@@ -1,0 +1,8 @@
+name: "tweenjs"
+title: "TweenJS"
+description: "CreateJS chainable tweening: Tween steps/actions, Timeline, Penner Ease; EaselJS integration."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - tweenjs
+  - tweenjs

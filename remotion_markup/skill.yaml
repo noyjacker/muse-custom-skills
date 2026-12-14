@@ -1,0 +1,8 @@
+name: "remotion_markup"
+title: "Remotion Markup"
+description: "Content, animation and effects best practices"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - remotion-markup
+  - remotion markup

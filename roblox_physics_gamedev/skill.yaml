@@ -1,0 +1,7 @@
+name: "roblox_physics_gamedev"
+title: "Roblox Physics Gamedev"
+description: "Roblox physics and spatial queries: assemblies, constraints, collision groups, Raycast and Shapecast, and network ownership. Use when parts fall through or jitter, Touched is unreliable, a ray hits the shooter, or BodyMovers need replacing. Not for hit legitimacy (`roblox-networking`), Humanoid move"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - roblox-physics-gamedev

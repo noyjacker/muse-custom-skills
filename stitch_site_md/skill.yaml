@@ -1,0 +1,5 @@
+name: "stitch_site_md"
+title: "site-md"
+description: "Analyze a project description or site requirements and synthesize a project constitution into SITE.md for the Stitch Build Loop"
+category: "Work and knowledge"
+include_in_prompt: true

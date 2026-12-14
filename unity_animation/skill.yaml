@@ -1,0 +1,7 @@
+name: "unity_animation"
+title: "Unity Animation"
+description: "Unity 6.3 LTS character animation with the Animator (Mecanim): states and transitions, blend trees, Avatar Mask layers, root motion and humanoid IK. Use for SetTrigger wiring, a transition that lags or never fires, sliding root motion, or an upper-body layer overriding the legs. Not for AI state mac"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - unity-animation

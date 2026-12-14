@@ -1,0 +1,7 @@
+name: "steam_publish"
+title: "Steam Publish"
+description: "Publishes or updates a game on Steam with Steamworks and SteamPipe: depots, app_build .vdf scripts, steamcmd uploads, beta branches, SetLive, store review and Coming Soon. Use for steamcmd, ContentBuilder, 'Failed to get application info', Steam Deck Verified or 'ship it on Steam'. Not for itch.io ("
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - steam-publish

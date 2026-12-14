@@ -1,0 +1,8 @@
+name: "two_js"
+title: "Two.js"
+description: "Renderer-agnostic 2D vector drawing (SVG/Canvas/WebGL): shapes, paths, groups, SVG import."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - two-js
+  - two.js

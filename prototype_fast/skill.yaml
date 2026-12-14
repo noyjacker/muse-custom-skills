@@ -1,0 +1,7 @@
+name: "prototype_fast"
+title: "Prototype Fast"
+description: "Builds a throwaway playable prototype in about an hour to answer one question, usually 'is this mechanic fun?': a one-question brief, a greybox, a debug HUD, a playtest and a keep, kill or retune call. Use for 'prototype this', 'just get something playable' or whether to keep prototype code. Not for"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - prototype-fast

@@ -1,0 +1,5 @@
+name: "stitch_shadcn_ui"
+title: "shadcn-ui"
+description: "Expert guidance for integrating and building applications with shadcn/ui components, including component discovery, installation, customization, and best practices."
+category: "Work and knowledge"
+include_in_prompt: true

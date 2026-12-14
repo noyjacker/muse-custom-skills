@@ -1,0 +1,5 @@
+name: "stitch_extract_static_html"
+title: "stitch::extract-static-html"
+description: ">-"
+category: "Work and knowledge"
+include_in_prompt: true

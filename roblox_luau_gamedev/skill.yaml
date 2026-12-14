@@ -1,0 +1,7 @@
+name: "roblox_luau_gamedev"
+title: "Roblox Luau Gamedev"
+description: "Roblox Luau scripting and code structure: services, Instances, Script vs LocalScript vs ModuleScript, the task library and typed Luau, with selene and luau-lsp checks. Use when a LocalScript does not run, a client gets nil after joining or wait() needs replacing. Not for remotes (`roblox-networking`"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - roblox-luau-gamedev

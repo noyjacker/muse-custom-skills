@@ -1,0 +1,7 @@
+name: "save_systems"
+title: "Save Systems"
+description: "Engine-neutral save and load with Godot and Python code: what to serialize, slots and autosave, atomic writes and versioned migration. Use for save/load or a continue button, or saves that corrupt after a crash or break after a patch. Not for Roblox DataStores (`roblox-datastores`), data assets (`go"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - save-systems

@@ -1,0 +1,5 @@
+name: "stitch_generate_design"
+title: "stitch::generate-design"
+description: ">-"
+category: "Work and knowledge"
+include_in_prompt: true

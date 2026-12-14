@@ -1,0 +1,7 @@
+name: "roblox_characters"
+title: "Roblox Characters"
+description: "Roblox player characters: CharacterAdded lifecycle, Humanoid and HumanoidRootPart, R6, R15 and custom rigs, respawn and Tools. Use when a character script breaks after respawn, animations do not play or replicate, or sprint code fights the Humanoid. Not for hit validation (`roblox-networking`), forc"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - roblox-characters

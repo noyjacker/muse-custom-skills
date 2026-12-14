@@ -1,0 +1,8 @@
+name: "remotion_render"
+title: "Remotion Render"
+description: "Export a Remotion video, still image, or editable OpenTimelineIO timeline"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - remotion-render
+  - remotion render

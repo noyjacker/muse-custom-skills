@@ -1,0 +1,7 @@
+name: "unity_build_pipeline"
+title: "Unity Build Pipeline"
+description: "Builds and ships Unity 6.3 LTS players: Build Profiles, IL2CPP vs Mono, managed stripping with link.xml, scripted BuildPlayer, Addressables and CI or headless builds. Use when automating a Unity build or MissingMethodException appears only in the player. Not for a build that is too big (`unity-build"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - unity-build-pipeline

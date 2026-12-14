@@ -1,0 +1,8 @@
+name: "remotion_best_practices"
+title: "Remotion Best Practices"
+description: "Router for all Remotion skills"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - remotion-best-practices
+  - remotion best practices
