@@ -1,0 +1,9 @@
+name: "blender"
+title: "Blender"
+description: "Blender 5.3.1 overview: bpy Python API, headless rendering, modeling/materials/geometry-nodes concepts, glTF/FBX export. Deep workflows live in the blender_* bundle skills."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender
+  - bpy
+  - blender headless render

@@ -1,0 +1,7 @@
+name: "blender_animation"
+title: "Blender Animation"
+description: "Animate Blender objects and rigs with keyframes, F-curves, action slots and NLA clips. Retarget Mixamo or BVH mocap, bake a control rig to a game skeleton, extract root motion or check a walk cycle for pops and hitches."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-animation

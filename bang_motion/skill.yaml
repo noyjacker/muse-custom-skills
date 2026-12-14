@@ -1,0 +1,14 @@
+name: "bang_motion"
+title: "Bang Motion"
+description: "Membangun motion graphic sinematik di browser (opener, promo, bumper, kinetic typography, explainer 16:9 atau 9:16) memakai HTML, CSS, dan GSAP, dengan hasil satu index.html yang bergerak seperti video, bukan slide presentasi."
+category: "Work and knowledge"
+include_in_prompt: true
+version: "1.19.0"
+triggers:
+  - bang-motion
+  - bang motion
+  - motion graphic
+  - video promo
+  - opener
+  - kinetic typography
+  - explainer

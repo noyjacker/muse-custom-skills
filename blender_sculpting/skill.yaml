@@ -1,0 +1,7 @@
+name: "blender_sculpting"
+title: "Blender Sculpting"
+description: "Sculpt organic forms and creatures in Blender. Use for multires detail, voxel remesh, dyntopo, masks, face sets and procedural sculpt operations before retopology or high-to-low baking."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-sculpting

@@ -1,0 +1,12 @@
+name: "cartoon_3d_short"
+title: "Cartoon 3D Short"
+description: "Make a 55-70 second vertical cartoon story short with 2D characters in a colourful 3D world, rendered with three.js inside Remotion, with voice narration, synthesized SFX and march-style music."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - cartoon-3d-short
+  - claude-animated-shorts
+  - animated shorts
+  - cartoon 3d short
+  - video kartun 3d
+  - shorts animasi cerita

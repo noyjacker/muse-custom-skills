@@ -1,0 +1,7 @@
+name: "blender_facial_shapekeys"
+title: "Blender Facial Shapekeys"
+description: "Set up Blender shape keys and facial rigs. Use for ARKit blendshapes, lip-sync visemes, mirrored expressions, corrective morphs and drivers. Check whether keys actually deform the mesh."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-facial-shapekeys

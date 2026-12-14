@@ -1,0 +1,7 @@
+name: "blender_video_editing"
+title: "Blender Video Editing"
+description: "Edit rendered shots, footage, music, titles and crossfades into an MP4 or image sequence in Blender's VSE. Track features and solve a camera in a live Clip Editor for a VFX match move."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-video-editing

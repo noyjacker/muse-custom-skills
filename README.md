@@ -2,8 +2,9 @@
 
 Koleksi custom skill untuk agen Muse milik [@noyjacker](https://github.com/noyjacker).
 
-- **431 skill**, 2161 file teks
+- **622 skill**, 6002 file teks
 - Setiap folder adalah satu skill dengan `SKILL.md` sebagai playbook utamanya
 - `node_modules`, file biner, dan symlink tidak disertakan (bisa di-install ulang)
 
-Snapshot di-upload dari workspace lokal pada 2026-12-11.
+Snapshot awal di-upload dari workspace lokal pada 2026-12-11, skill baru
+ditambahkan pada 2026-12-14.

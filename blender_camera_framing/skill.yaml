@@ -1,0 +1,7 @@
+name: "blender_camera_framing"
+title: "Blender Camera Framing"
+description: "Fit a new Blender camera or check shot framing across animation frames. Use for cropped subjects, safe areas, copy space, portrait or orthographic layouts, lens shift and near/far clipping."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-camera-framing

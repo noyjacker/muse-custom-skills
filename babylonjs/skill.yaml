@@ -1,0 +1,9 @@
+name: "babylonjs"
+title: "Babylon.js"
+description: "3D game engine for the browser with Babylon.js 9.39.0: Engine/Scene, cameras, PBR materials, glTF loading, Havok physics, GUI, particles, WebXR."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - babylonjs
+  - babylon.js
+  - 3d game browser engine

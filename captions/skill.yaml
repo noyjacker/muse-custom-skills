@@ -1,0 +1,5 @@
+name: "captions"
+title: "Captions"
+description: "Word-synced green-screen captions for shorts, timed to narration and kept clear of the Shorts UI."
+category: "Work and knowledge"
+include_in_prompt: true

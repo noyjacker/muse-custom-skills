@@ -1,0 +1,12 @@
+name: "animejs"
+title: "Anime.js"
+description: "Build web animations with Anime.js v5 (animate, timelines, stagger, scope, scroll, draggable, split and scramble text, SVG, WAAPI, springs) for CSS, SVG, HTML, Canvas2D, WebGL and plain JS objects."
+category: "Work and knowledge"
+include_in_prompt: true
+version: "5.0.1"
+triggers:
+  - animejs
+  - anime.js
+  - juliangarnier/anime
+  - animasi animejs
+  - timeline stagger

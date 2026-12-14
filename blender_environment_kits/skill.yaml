@@ -1,0 +1,7 @@
+name: "blender_environment_kits"
+title: "Blender Environment Kits"
+description: "Build Blender terrain from noise or a heightmap, scatter trees and rocks by slope and height, export biome masks, or check modular wall and floor kit pieces against a snap grid."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-environment-kits

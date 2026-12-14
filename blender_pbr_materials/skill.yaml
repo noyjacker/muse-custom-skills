@@ -1,0 +1,7 @@
+name: "blender_pbr_materials"
+title: "Blender Pbr Materials"
+description: "Wire a PBR material from texture maps or a measured preset in Blender. Use for Principled BSDF, metal and roughness values, ORM packing, color spaces, normal conventions, transparency and displacement."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-pbr-materials

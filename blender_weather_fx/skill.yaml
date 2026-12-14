@@ -1,0 +1,7 @@
+name: "blender_weather_fx"
+title: "Blender Weather Fx"
+description: "Create looping rain, falling snow, ash or embers in Blender. Add wet surfaces, puddles, ripples, snow cover and storm lightning, with geometry or masks for real-time use."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-weather-fx

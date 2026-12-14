@@ -1,0 +1,7 @@
+name: "blender_addon_development"
+title: "Blender Addon Development"
+description: "Write or debug a Blender add-on or extension with an operator, panel, bpy.props, preferences or modal tools. Use for registration errors, manifest validation, package builds, bundled wheels and reload tests."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-addon-development

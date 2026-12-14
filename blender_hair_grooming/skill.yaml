@@ -1,0 +1,7 @@
+name: "blender_hair_grooming"
+title: "Blender Hair Grooming"
+description: "Groom hair, fur or a beard on a Blender surface. Use for scalp masks, guide curves, interpolated children, curl, clumping, strand materials or game hair cards and their texture atlas."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-hair-grooming

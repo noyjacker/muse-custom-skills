@@ -1,0 +1,7 @@
+name: "blender_rendering"
+title: "Blender Rendering"
+description: "Render stills, animation frames or previews in Blender Cycles, EEVEE or Workbench. Use for GPU selection, denoising, samples, color management, multi-camera jobs, EXR passes and MP4 output."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-rendering

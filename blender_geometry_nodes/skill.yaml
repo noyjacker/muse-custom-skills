@@ -1,0 +1,7 @@
+name: "blender_geometry_nodes"
+title: "Blender Geometry Nodes"
+description: "Build or debug Blender Geometry Nodes tools, procedural modifiers, fields and attributes. Use to inspect sockets, wire a node tree from JSON, instance geometry, or work with repeat and simulation zones."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-geometry-nodes

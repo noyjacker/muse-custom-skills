@@ -1,0 +1,7 @@
+name: "blender_workflow_recipes"
+title: "Blender Workflow Recipes"
+description: "Plan complete multi-stage Blender projects such as a game-ready character from an AI generated mesh, a baked prop with LODs, a Roblox accessory, a procedural environment, or a finished product shot. Sequence specialist tools and verify handoffs."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-workflow-recipes

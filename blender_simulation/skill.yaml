@@ -1,0 +1,7 @@
+name: "blender_simulation"
+title: "Blender Simulation"
+description: "Simulate Blender cloth draping, rigid body collisions, soft fabric, hair dynamics, fluids or smoke. Use for pinning, colliders, cache baking, Geometry Nodes physics and converting motion to keys."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-simulation

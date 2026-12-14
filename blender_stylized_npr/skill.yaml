@@ -1,0 +1,7 @@
+name: "blender_stylized_npr"
+title: "Blender Stylized Npr"
+description: "Create anime, cartoon or cel shading in Blender. Use for toon bands, rim lighting, ink outlines, inverted hulls, Line Art, Grease Pencil and stylized rendering for games."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-stylized-npr

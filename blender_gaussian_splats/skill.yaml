@@ -1,0 +1,7 @@
+name: "blender_gaussian_splats"
+title: "Blender Gaussian Splats"
+description: "Inspect and import 3D Gaussian splat scans from PLY or SPZ in Blender. Check point budgets, opacity, rotation and spherical harmonics, then preview a local crop or create a filtered copy. Native editing needs Blender 5.3."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-gaussian-splats

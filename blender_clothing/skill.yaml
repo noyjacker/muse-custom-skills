@@ -1,0 +1,7 @@
+name: "blender_clothing"
+title: "Blender Clothing"
+description: "Make Blender clothing follow a character through poses and body morphs. Use for a shirt, pants or layered outfit, transfer skin weights, hide covered faces and check body clipping or poke-through."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-clothing

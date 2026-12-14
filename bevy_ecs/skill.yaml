@@ -1,0 +1,7 @@
+name: "bevy_ecs"
+title: "Bevy Ecs"
+description: "Builds and debugs Bevy 0.20 games in Rust: components, Query and Commands systems, schedules, States, observers and headless tests. Use when Cargo.toml depends on bevy, on a B0001 query-conflict panic, or pre-0.20 code (EventReader, SpriteBundle). Not for engine-neutral AI, generation, physics or sh"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - bevy-ecs

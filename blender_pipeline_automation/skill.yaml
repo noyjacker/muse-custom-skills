@@ -1,0 +1,7 @@
+name: "blender_pipeline_automation"
+title: "Blender Pipeline Automation"
+description: "Batch convert a folder of FBX, GLB, OBJ, USD or .blend files in headless Blender. Inventory a library, run a skill over multiple files, shard a job or diagnose CLI and CI automation."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-pipeline-automation

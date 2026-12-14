@@ -1,0 +1,7 @@
+name: "blender_scene_setup"
+title: "Blender Scene Setup"
+description: "Organize a Blender scene by units, naming conventions, origins and collections. Audit transforms and missing files, append or link libraries, manage overrides and build asset library catalogs."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-scene-setup

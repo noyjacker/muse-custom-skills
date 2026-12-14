@@ -1,0 +1,9 @@
+name: "agent_sync"
+title: "Agent Sync"
+description: "agent-sync CLI (Kasakir-AI) that keeps AI coding agents in step: syncs skills, MCP servers, subagents, instructions and memory from one source agent, with a pinned skills catalog. Documentation only; CLI not installed."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - agent-sync
+  - agent sync
+  - kasakir

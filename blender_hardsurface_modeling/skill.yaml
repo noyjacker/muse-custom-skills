@@ -1,0 +1,7 @@
+name: "blender_hardsurface_modeling"
+title: "Blender Hardsurface Modeling"
+description: "Model hard-surface props, furniture, vehicles and mechanical parts in Blender. Choose a bevel, boolean, subdivision and weighted normals stack, tune the silhouette and resolve pinching or shading seams."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-hardsurface-modeling

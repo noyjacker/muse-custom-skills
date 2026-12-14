@@ -1,0 +1,7 @@
+name: "blender_texturing"
+title: "Blender Texturing"
+description: "Add wear, grime, dust, rust or roughness variation to Blender materials. Place a decal or sticker, build trim sheets and tileable surfaces, blend with vertex colors or prepare a painted finish for baking."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-texturing

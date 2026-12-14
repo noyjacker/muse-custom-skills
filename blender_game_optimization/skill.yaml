@@ -1,0 +1,7 @@
+name: "blender_game_optimization"
+title: "Blender Game Optimization"
+description: "Reduce triangle count, draw calls and texture memory for Blender game assets. Measure mobile, web, VR or desktop budgets, clean meshes, make LODs, or plan collision proxies and instancing."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-game-optimization

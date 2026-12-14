@@ -1,0 +1,7 @@
+name: "blender_lighting_lookdev"
+title: "Blender Lighting Lookdev"
+description: "Set up Blender studio lighting, HDRI environments, three-point rigs, product backdrops and looping turntables. Use to judge materials under controlled light or present a finished asset."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - blender-lighting-lookdev
