@@ -1,0 +1,8 @@
+name: "img2threejs"
+title: "Img2threejs"
+description: "Rebuild the object in a reference image as a procedural, animation-ready Three.js model, or as a textured GLB via an image-to-3D generator plus Blender cleanup."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - img2threejs
+  - image to 3d three.js

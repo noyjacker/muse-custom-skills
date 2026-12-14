@@ -1,0 +1,11 @@
+name: "lume"
+title: "LUME"
+description: "GPU-powered 3D HTML with LUME 0.3.0-alpha.46: declarative lume-scene/box/sphere/light/camera/model custom elements over WebGL and CSS3D, reactive via Solid.js."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - lume
+  - 3d html
+  - lume-box
+  - webgl custom elements
+  - scene 3d html

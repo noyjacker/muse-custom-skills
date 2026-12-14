@@ -1,0 +1,11 @@
+name: "lottie_web"
+title: "Lottie Web"
+description: "Play After Effects/Bodymovin JSON animations with lottie-web 5.13.0: svg/canvas/html renderers, playback and segment control, scroll/hover scrubbing, events, and text replacement."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - lottie
+  - lottie-web
+  - bodymovin
+  - animasi after effects json
+  - animated icon lottie

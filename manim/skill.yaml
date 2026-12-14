@@ -1,0 +1,11 @@
+name: "manim"
+title: "Manim"
+description: "Mathematical and explanatory animations with Manim Community 0.22.1: Scene/Mobject choreography, transforms, graphs, MathTex, updaters, 3D scenes, CLI rendering to MP4/GIF/PNG."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - manim
+  - animasi matematika
+  - math explainer video
+  - 3blue1brown style
+  - video penjelasan animasi

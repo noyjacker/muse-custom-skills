@@ -1,0 +1,11 @@
+name: "konva"
+title: "Konva"
+description: "Interactive HTML5 Canvas graphics with Konva 10.14.0: scene graph, events, drag and drop, Transformer, animation, filters, and export for editors, whiteboards, and diagrams."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - konva
+  - konvajs
+  - canvas editor
+  - whiteboard canvas
+  - drag drop canvas

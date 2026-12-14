@@ -1,0 +1,7 @@
+name: "level_design"
+title: "Level Design"
+description: "Engine-neutral level design with Godot checks: player metrics from the real controller, key and ability gating with a soft-lock check, and pacing. Use when laying out a level or metroidvania gates, or players get lost or a key sits behind its own door. Not for generation (`procedural-gen`), painting"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - level-design
