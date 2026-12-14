@@ -1,0 +1,7 @@
+name: "unity_scriptableobjects"
+title: "Unity Scriptableobjects"
+description: "Unity 6.3 LTS data and decoupling with ScriptableObjects: CreateAssetMenu config assets, shared runtime variables, event channels and .asset files made from code. Use for replacing singletons, data-driven items or cards, or values that persist after leaving Play mode. Not for saving progress (`save-"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - unity-scriptableobjects

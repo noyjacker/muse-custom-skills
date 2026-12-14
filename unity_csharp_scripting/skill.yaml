@@ -1,0 +1,7 @@
+name: "unity_csharp_scripting"
+title: "Unity Csharp Scripting"
+description: "Writes and fixes Unity 6.3 LTS C# gameplay scripts: MonoBehaviour lifecycle, serialization, .meta/GUID discipline and command-line tests. Use for new or renamed .cs files, 'Missing script' or a field missing from the Inspector. Not for physics (`unity-physics`), input (`unity-input-system`), data as"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - unity-csharp-scripting

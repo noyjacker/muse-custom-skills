@@ -1,0 +1,7 @@
+name: "unity_physics"
+title: "Unity Physics"
+description: "Unity 6.3 LTS physics in 3D and 2D: Rigidbody and Rigidbody2D, forces and linearVelocity, the layer collision matrix and raycasts. Use when an object falls through the floor, OnTriggerEnter never fires, or a ground ray hits the player. Not for engine-neutral tunnelling tuning (`physics-tuning`), til"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - unity-physics

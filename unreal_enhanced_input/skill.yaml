@@ -1,0 +1,7 @@
+name: "unreal_enhanced_input"
+title: "Unreal Enhanced Input"
+description: "Unreal Engine 5 (UE 5.8) player input with Enhanced Input: Input Actions (IA_), Mapping Contexts (IMC_), ETriggerEvent bindings and remappable keys. Use when wiring move, look or fire, building a rebind menu, or input does nothing, stops after respawn or fires every frame. Not for engine-neutral inp"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - unreal-enhanced-input

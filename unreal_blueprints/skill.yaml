@@ -1,0 +1,7 @@
+name: "unreal_blueprints"
+title: "Unreal Blueprints"
+description: "Unreal Engine 5 (UE 5.8) Blueprint visual scripting: Blueprint Classes vs the Level Blueprint, Event Graph, and Cast, Interfaces and Event Dispatchers. Use for BP graphs, how one Blueprint calls another, 'cast failed', slow Event Tick or Blueprint compile errors. Not for C++ (`unreal-cpp-gameplay`),"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - unreal-blueprints

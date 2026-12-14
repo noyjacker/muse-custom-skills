@@ -1,0 +1,7 @@
+name: "unity_tilemap_2d"
+title: "Unity Tilemap 2D"
+description: "Unity 6.3 LTS 2D tilemaps: the Tile Palette, Tilemap Collider 2D with a Composite Collider, Rule Tiles and runtime SetTile. Use for painting or generating a tile level, seams between tile colliders, RuleTile not found, or hex and isometric grids. Not for level design (`level-design`), generation (`p"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - unity-tilemap-2d
