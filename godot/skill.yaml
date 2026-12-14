@@ -1,0 +1,9 @@
+name: "godot"
+title: "Godot"
+description: "Godot Engine 4.8 overview: scenes/nodes, GDScript, signals, 2D/3D physics, UI, animation, shaders, headless export. Deep systems live in the godot_* gamedev skills."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - godot
+  - gdscript
+  - godot export

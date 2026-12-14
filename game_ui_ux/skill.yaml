@@ -1,0 +1,7 @@
+name: "game_ui_ux"
+title: "Game Ui Ux"
+description: "Engine-neutral design rules for game HUDs and menus: anchors and containers, scaling, safe areas, gamepad focus, HUDs driven by events instead of polling, and accessibility minimums. Use for menus, health bars or inventory screens that break on ultrawide or phones. Pair with `godot-ui-control` or `r"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - game-ui-ux

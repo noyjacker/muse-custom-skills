@@ -1,0 +1,7 @@
+name: "godot_csharp"
+title: "Godot Csharp"
+description: "C# and .NET in Godot 4.7: partial node classes, the PascalCase lifecycle, [Export] and [Signal], signals as C# events, the .csproj and calling GDScript. Use for .cs scripts in Godot, porting GDScript to C#, a failed build, or a failed web or Android export. Not for GDScript (`godot-gdscript`), Unity"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - godot-csharp

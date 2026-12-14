@@ -1,0 +1,7 @@
+name: "godot_nodes_scenes"
+title: "Godot Nodes Scenes"
+description: "Godot 4.7 scene-tree structure: reusable .tscn scenes, instantiate(), autoloads and a checker for broken res:// paths and uids. Use when spawning bullets or enemies, or on 'Node not found', 'previously freed instance' or scenes broken after files moved, even if the user only says the project broke. "
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - godot-nodes-scenes

@@ -1,0 +1,7 @@
+name: "godot_multiplayer"
+title: "Godot Multiplayer"
+description: "Godot 4.7 high-level multiplayer: ENet host and join, @rpc with rpc_id(), MultiplayerSpawner and MultiplayerSynchronizer, with a two-instance headless test. Use for online or LAN co-op in Godot, or a rejected RPC, spawned nodes missing on clients, or state that does not sync. Not for Roblox (`roblox"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - godot-multiplayer

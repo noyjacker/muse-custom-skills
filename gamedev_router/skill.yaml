@@ -1,0 +1,7 @@
+name: "gamedev_router"
+title: "Gamedev Router"
+description: "Routes any game-development request to the right skills: detects the engine (Godot, Unity, Unreal, Ebitengine, Bevy, Phaser, PixiJS, three.js, Defold, LÖVE, pygame, Roblox) and the task, then reads the chosen skill. Use to make a game or when unsure which gamedev skill fits a gameplay, art, UI, audi"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - gamedev-router

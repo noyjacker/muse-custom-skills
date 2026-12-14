@@ -1,0 +1,8 @@
+name: "humanizer"
+title: "Humanizer"
+description: "humanizer"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - humanizer
+  - humanizer

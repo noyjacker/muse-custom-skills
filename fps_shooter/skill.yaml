@@ -1,0 +1,7 @@
+name: "fps_shooter"
+title: "Fps Shooter"
+description: "Designs first-person shooter combat in any engine: hitscan vs projectiles, time-to-kill, damage falloff, recoil patterns, ADS sensitivity and lag-compensated hits. Use for a Doom- or Counter-Strike-like, or guns that feel weak or shots that do not register. Not for the camera rig (`camera-systems`),"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - fps-shooter

@@ -1,0 +1,7 @@
+name: "game_jam"
+title: "Game Jam"
+description: "Plans and ships a game jam entry against a fixed deadline: reads the jam rules, scopes to the clock, keeps a cut list and checks the build before submitting. Use for Ludum Dare, GMTK, Global Game Jam or any itch.io jam, a 48-hour game, or 'we're behind, what do we cut'. Not for untimed experiments ("
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - game-jam

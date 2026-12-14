@@ -1,0 +1,7 @@
+name: "game_feel"
+title: "Game Feel"
+description: "Adds engine-neutral juice to a working mechanic: trauma-based screen shake, hit-stop, eased tweens, squash and stretch, and knockback. Use when the game feels flat, weightless or not punchy, or hits and jumps should feel satisfying. Not for coyote time (`platformer`), input buffering (`input-systems"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - game-feel

@@ -1,0 +1,7 @@
+name: "dialogue_systems"
+title: "Dialogue Systems"
+description: "Builds engine-neutral branching dialogue with Ink, Yarn Spinner or a small JSON graph runner: lines, choices, conditions, variables and localization IDs. Use for NPC conversations, dialogue trees, barks, .ink or .yarn files, or dialogue that dead-ends. Not for visual-novel backlog and skip (`visual-"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - dialogue-systems

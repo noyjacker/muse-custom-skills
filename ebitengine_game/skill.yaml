@@ -1,0 +1,7 @@
+name: "ebitengine_game"
+title: "Ebitengine Game"
+description: "Creates, debugs and packages 2D games in Go with Ebitengine v2: a play-and-retry loop, input, pixel-art scaling, text, audio and desktop, WASM or mobile builds. Use when go.mod requires ebiten/v2 or the user wants a game in Go, or on blurry pixel art, missed key presses or stutter. Not for engine pa"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - ebitengine-game

@@ -1,0 +1,7 @@
+name: "godot_3d_essentials"
+title: "Godot 3D Essentials"
+description: "Godot 4.7 3D scene setup: Camera3D, lights, WorldEnvironment (sky, ambient, tonemap, fog), StandardMaterial3D, GridMap and local vs global transforms, with a headless scene check. Use when a 3D scene renders black or washed out, a mesh is invisible, or a child rotates on the wrong axis. Not for spat"
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - godot-3d-essentials
