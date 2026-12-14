@@ -1,0 +1,7 @@
+name: "defold_core"
+title: "Defold Core"
+description: "Builds and debugs Defold 1.14 games in Lua: collections, game objects, input focus, msg.post messaging, factories, collection proxies and Bob builds. Use for .collection or .script files, on_input never firing, a proxy that never loads, or 'could not be found when dispatching message'. Not for LÖVE "
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - defold-core

@@ -1,0 +1,9 @@
+name: "chrome_devtools_mcp"
+title: "Chrome DevTools MCP"
+description: "Chrome DevTools for agents: MCP server + CLI to control/inspect live Chrome (performance traces, network/console debugging, screenshots, automation). Documentation only; server not registered."
+category: "Work and knowledge"
+include_in_prompt: true
+triggers:
+  - chrome-devtools-mcp
+  - chrome devtools mcp
+  - debug chrome agent
