@@ -88,6 +88,18 @@
 
 - Present the exact draft, the anchor and the kit result for approval before any submission.
 
+## Verify rotating codes at submission time
+
+- Fetch any play code or other rotating token from the current edition listing when you draft the entry and again immediately before you post or submit, because daily editions replace the code and a code that was correct for the previous edition fails the current one.
+
+- Compare the fetched code character for character against every post and entry link that must carry it, and never copy the code from a previous edition, from memory or from an earlier draft.
+
+- Stop and fetch the fresh code when the edition has rolled over between drafting, approval and submission, then update every affected post and seek approval for the exact corrected text wherever posting approval is required.
+
+- Compare the submitted code against the current listing first when the kit rejects an entry_link check on a rotating code entry, before you change anything else in the entry.
+
+- Record the code, the edition deadline and the time you checked the listing in the submission record so a later rejection can be traced to the edition that was actually submitted.
+
 ## Available connectors
 
 - [GitHub](/opt/muse/connectors/github/CONNECTOR.md) for reading an existing repository and for pushing text only files to a repository the user created.
