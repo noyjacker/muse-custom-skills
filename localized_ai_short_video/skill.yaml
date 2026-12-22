@@ -1,0 +1,26 @@
+name: localized_ai_short_video
+title: Localized AI Short Video
+description: Produce a multi-scene AI short video within a credit budget, with speech, on-screen text and character appearance in the target language and consistent across scenes, and use it when pricing generator stages, generating scene prompts or replacing clip narration.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:d39978a3-6ad8-4ce5-b4e5-b5d0723805a5
+  - message:6549a8e3-0eba-4ee6-a687-7de4b334197e
+  - message:7d921f3d-5c30-497e-86a9-d73cf9ea488f
+  - message:75aa9ddf-8306-4a50-a9d3-87eaccbade07
+  - message:a1ba8685-956f-4d4b-87ae-5fac4f6e5369
+  - message:152c7b0f-7cc3-4651-bb3c-c7309caf192e
+  - message:assistant-msg-01a29377-d251-7e3a-8026-a513ed75b9a3
+  - message:83a775af-87dd-4289-8d0e-c5878afb9461
+  - message:assistant-msg-01a29379-62ac-773f-976a-20fed511713e
+  measurement:
+    proxy_metric_id: localized_video_correction_rate
+    success_criterion: Over 14 days from 2026-12-21, every localized AI short video delivered needs no user correction for wrong speech language, wrong voice accent, leftover foreign on screen text, or changed outfit, face or hairstyle between scenes, and no credit-deducting generator step is recommended before every remaining stage including chat edits, assets, storyboard and render is priced against the balance with an unknown stage treated as unknown rather than zero.
+    window_days: 14
+  needs_review: false
+  rationale: On 2026-12-14 the user asked for Indonesian speech (d39978a3) and the delivered video still sounded English (6549a8e3) because the original clip speech was only lowpassed and ducked under the new narration, so it leaked through. After the original audio was muted and the final transcript verified as Indonesian, the user still heard English (7d921f3d) because the chosen voice sounded English accented, and only settled after picking a voice from samples (75aa9ddf). The same session, scene prompts without a repeated outfit description let clothing drift until the user asked for outfits that do not change between prompts (a1ba8685), after which verbatim outfit wording plus last frame chaining kept appearance consistent. Skill search found video_editing, captions and cartoon skills but none covering speech language replacement or cross scene prompt consistency, and those custom skills are not managed here. This skill records the mute instead of duck rule, transcript plus voice accent verification, full on screen text localization, and verbatim appearance wording per scene. On 2026-12-20 the user asked how many minutes a 120 credit balance bought (152c7b0f), was told to press the asset breakdown step priced at 29.88 credits before the storyboard and render stages were priced (assistant-msg-01a29377), then reported credits had been deducted (83a775af) for a chat response, with a 13.53 credit rewrite also on offer (assistant-msg-01a29379). A staged short drama route can therefore strand a small balance before any video exists, so this skill prices every stage end-to-end, treats unknown stage prices as unknown, warns that chat edits deduct, and prefers direct cheap-model generation when the staged total does not fit.
+  review_after: 2027-01-04T03:47:00+07:00
+  reviewed_at: 2026-12-21T03:47:00+07:00

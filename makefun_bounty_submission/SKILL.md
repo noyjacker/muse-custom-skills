@@ -1,5 +1,21 @@
 # Make.fun Bounty Submission
 
+## Classify free from the per entrant fee
+
+- Read `entryFeeUsd` in the singular to classify a bounty, because that field is the fee charged to each entrant.
+
+- Call a bounty free only when `entryFeeUsd` is null or zero, and call it paid whenever `entryFeeUsd` is above zero, however small the amount.
+
+- Ignore `entryFeesUsd` in the plural when you classify, because that field is the total fees collected so far and reads 0.00 on a paid bounty that nobody has entered yet.
+
+- Treat the bounty as fee unknown when `entryFeeUsd` is missing or unreadable, and keep it out of every free queue and auto submit run until a fresh fetch shows the singular field.
+
+- Recheck `entryFeeUsd` from a fresh fetch immediately before you build or submit an entry that an earlier run classified or queued, because a queued classification can carry the wrong field reading forward.
+
+- Remove a misclassified bounty from the free queue at once and report the correction with its actual per entrant fee, instead of letting the next run inherit the free label.
+
+- Name the singular field and its value in every free or paid report, so the classification can be checked from the report alone.
+
 ## Anchor before you write
 
 - Quote the drand round and anchor hash before you write any entry file.
@@ -86,7 +102,7 @@
 
 - Ask the user to create any new repository because the connector cannot create repositories on the tested accounts.
 
-- Present the exact draft, the anchor and the kit result for approval before any submission.
+- Present the exact draft, the anchor and the kit result for approval before any submission that requires user approval for that entry.
 
 ## Verify rotating codes at submission time
 

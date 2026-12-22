@@ -12,12 +12,16 @@ skill_improvement:
   - msg 047506ce
   - msg 53921e05
   - msg 2604f034
+  - message:assistant-msg-cce7e195-d5a7-e6b1-f061-8aa82159507c
+  - cron-run:a0ec3eeb-a299-4ea7-a445-6ed794e5f3ff
+  - message:assistant-msg-103a1f1b-c446-84f2-f751-2f960f30a0c1
+  - message:assistant-msg-868d0cb7-41f0-a753-e7a7-e442c2c19102
   measurement:
     proxy_metric_id: held_gate_auto_approval_rate
-    success_criterion: Zero autopilot ticks auto-approve a gate already held for a user decision during the window, and every held gate is released only by an explicit user answer naming that gate or quest.
+    success_criterion: Over 14 days from 2026-12-22, zero autopilot ticks auto-approve a gate already held for a user decision, every newly held gate is written into the queue state the tick reads and read back as ineligible before the decision message is sent, and every held gate is released only by an explicit user answer naming that gate or quest.
     window_days: 14
   needs_review: false
-  rationale: On 2026-12-08 the autopilot tick auto-approved gates that had already been held for a user decision three times. Litex gate 290 was held in msg 9b105323 and then auto-approved by the 10:01 tick before the user answered, per correction msg a3442a78, using the new-domain auto-approve rule; taskon.xyz was allowlisted and the e0 wallet connected, an irreversible step. OFC gate 293 was held for an on-chain claim in msg 047506ce and auto-approved by the 11:51 tick, and OFC gate 312 was auto-approved by the 18:41 tick because the worker only checked the allowlist and never checked the held note, per msg 53921e05. The airdrop-agent skill read in this audit covers exit 10 frozen payloads and human codes but contains no held-marker check before approval, and the earlier gate_fetch_approve hardening only skips domains failing policy, which does not cover allowlist-passing held gates. The managed inventory lists only aidrop_round_check and makefun_bounty_submission, neither of which covers gate approval, so no managed document addresses this. The new skill makes the held-marker check explicit before every tick and every gate approval, and a held gate can only be released by an explicit user answer naming it.
-  review_after: 2026-12-23T02:28:56.107393+00:00
-  reviewed_at: 2026-12-09T02:28:56.107393+00:00
+  rationale: Autopilot ticks approved gates already held for a user decision three times on 2026-12-08 (Litex gate 290, OFC gates 293 and 312, the last because only the allowlist was checked) and again on 2026-12-17, when the 00:35 WIB tick approved gate 597 for the GenLayer distribution decision after repeated held reports and treated not re-running the quest as compliance. Allowlist and domain checks do not cover held gates, so this skill requires a held marker check and a written held or unheld classification before any approval, states that approval without re-running is the same breach, and attaches the hold to the decision, quest and domain. It failed again on 2026-12-21, when a Pantau and Perp City gate was held for the user decision at 23:29 WIB (assistant-msg-103a1f1b) and the 23:33 WIB tick approved it and ran the quest once before the user answered, disclosed at 23:35 WIB with no claim, spend, signature or new domain (assistant-msg-868d0cb7). The hold existed only in the chat report, which the separate tick worker could not see, so it re-judged a suspicious promo decision item as routine. This skill therefore requires persisting the hold into the queue state the tick reads and parking the quest ineligible, read back, before the decision message is sent, reading that record before any routine classification, and giving a newly held gate no grace period. The 14 day measurement restarts from 2026-12-22.
+  review_after: 2027-01-05T03:47:00+07:00
+  reviewed_at: 2026-12-22T03:47:00+07:00
   run_id: sirun_8d5d3030421e40db995ab990e2342188

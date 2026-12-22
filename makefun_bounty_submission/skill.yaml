@@ -1,6 +1,6 @@
 name: makefun_bounty_submission
 title: Make.fun Bounty Submission
-description: Submit a make.fun bounty entry with verified authorship reproduction, choosing the bundle or recording route from the competition flags, and use it whenever you build or re-home a make.fun entry.
+description: Classify a make.fun bounty as free or paid from its per entrant fee and submit an entry with verified authorship reproduction, and use it whenever you queue, build or re-home a make.fun entry.
 category: Creation
 include_in_prompt: false
 skill_improvement:
@@ -10,12 +10,15 @@ skill_improvement:
   - assistant-msg-317aac1f-ad92-07c6-8e3c-538297e5df1b
   - 01a26c16-c5b9-75cd-b78a-bde7da6a1ca5
   - /home/hatch/workspace/custom-skills/makefun_bounty_submission/SKILL.md
+  - assistant-msg-47969666-3684-35d5-4407-25bcdeeabf2d
+  - cron-run:650cc74c-6b26-4b79-a575-ea99b510f3b2
+  - assistant-msg-776694ee-cf99-53d2-0ff1-d24efdc6aa97
   measurement:
     proxy_metric_id: objective_success_rate
-    success_criterion: Over the next 14 days, every make.fun entry that carries a rotating play code is submitted with the current edition code verified at submission time, with zero entry_link rejections caused by a stale previous edition code and no repost or reapproval needed to correct a code.
+    success_criterion: Over the next 14 days, no paid make.fun bounty is reported, queued or auto submitted as free, every free or paid classification report names entryFeeUsd in the singular and its value, with free only on a null or zero value, and every entry that carries a rotating play code is submitted with the current edition code verified at submission time with zero stale code entry_link rejections.
     window_days: 14
   needs_review: false
-  rationale: 'In this window a Boost X edition was first submitted with the previous edition play code and rejected on entry_link, then needed corrected reposts and fresh approval before the resubmission 01a26c16-c5b9-75cd-b78a-bde7da6a1ca5 scored (assistant-msg-317aac1f-ad92-07c6-8e3c-538297e5df1b). The managed makefun_bounty_submission skill at revision 99912e08bb954a31894e7f94bcc4741b1112d701549351e6486a8e36bc3e4ed5 covers anchoring, recording, authorship, the execution-risk flag and route choice, but contains no rotating code check, so the fresh code lesson lived only in memory and alignment notes rather than in the playbook the builder reads. This proposal adds one separable section requiring the code to be fetched from the current listing at draft time and again immediately before posting or submitting, compared character for character, and recorded with its edition deadline. It does not touch the execution-risk flag section, whose measurement window runs to 2026-12-23, and it preserves the existing descriptor and learning history. Other signals were checked and rejected: the Wallet Payday flag halt is an in-window measurement miss for the existing flag section and must not be re-proposed before 2026-12-23, the autopilot held gate guard is likewise in window, the single failed cron run flop-balance-inflow-watch (3e1cd8e3-58d7-4b06-a2f1-deb75e237cd9) and the repeated jumptask and dachain paused workers carry no attributable skill lesson, the 120 tool failures are mostly exec calls without detail, handoff suppression and goals_bookkeeping candidates are system prompt scope, only 3 learned skills are active so no consolidation is triggered, and no recovered notes or amendment reviews appear in the inventory.'
-  review_after: 2026-12-27T02:28:24.501677+00:00
-  reviewed_at: 2026-12-13T02:28:24.501677+00:00
+  rationale: 'On 2026-12-18 the 14:09 WIB make.fun watch classified three new one line bounties as free and light from entryFeesUsd 0.00 and queued them for auto submit after they opened, and the user was told three free entries were queued (assistant-msg-47969666-3684-35d5-4407-25bcdeeabf2d). The 15:09 WIB run corrected this before any submit or spend (cron-run:650cc74c-6b26-4b79-a575-ea99b510f3b2, assistant-msg-776694ee-cf99-53d2-0ff1-d24efdc6aa97): the three were paid at 0.50 USD per entrant. entryFeeUsd in the singular is the per entrant fee and entryFeesUsd in the plural is total fees collected, so a paid bounty with no entrants yet reads 0.00 in the plural field. Earlier runs in the same window also cited only the plural field for bounties that happened to be free, so the wrong field was the standing classification habit, not a one off typo. This skill already governed submission and rotating play codes, whose 2026-12-13 stale code lesson and measurement are kept in the combined criterion, but it had no fee classification rule. The opening section requires the singular field, treats a missing singular field as fee unknown rather than free, rechecks queued items from a fresh fetch before building or submitting, and names the singular field and value in every report. The 14 day measurement runs from 2026-12-18.'
+  review_after: 2027-01-01T16:06:00+07:00
+  reviewed_at: 2026-12-18T16:06:00+07:00
   run_id: sirun_d4cabfe9e4ae419aa6dfdd4ed44e8cb9

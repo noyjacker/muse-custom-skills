@@ -1,0 +1,39 @@
+name: scheduled_job_execution_verification
+title: Scheduled Job Execution Verification
+description: Prove a scheduled job or detached monitor actually executed, stayed alive and delivered its report, and keep blocked or long-running delegated work visibly reported, using it whenever a cron, watch, supervisor, recurring automation or long build or submit is set up, fixed, waiting, or suspected of silently not running or opening overlapping work.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:5c6b4d7f-7ba1-4260-ab54-1326623dfde0
+  - message:c550f171-35df-4d1c-a456-9693f2ce7c57
+  - message:assistant-msg-01a27aff-9adc-7fdd-81eb-1cde417044b9
+  - message:assistant-msg-01a27aff-d999-7f52-b2aa-8fd93f381ebf
+  - message:3095e768-864e-4701-a43a-dc29a61709e3
+  - message:assistant-msg-01a27b03-3481-762f-a09d-d6daaab25189
+  - message:assistant-msg-9246db17-ef54-4a07-b1d3-8e2f444579e7
+  - message:assistant-msg-5921060a-6f9a-84de-6823-6c231875db43
+  - message:assistant-msg-461af386-3fdf-f42b-0317-ddf4c9b4ca92
+  - message:assistant-msg-5ffe49ae-d81e-0b1d-1e75-30f99216c944
+  - message:fcc9ff9b-3e2e-4f0f-97fb-fc72a1fad3a3
+  - message:assistant-msg-01a28ba2-1292-7f2d-9262-b8efa718aada
+  - message:edac927c-ff42-4445-a073-fab7fc3e8b65
+  - message:assistant-msg-01a28e15-0f4f-7584-bc20-455d08b5cb4b
+  - message:5343afe7-29cb-452f-9f28-6ddfb1d0a95f
+  - message:assistant-msg-01a28ea9-021e-7894-8df6-99f731d44ad6
+  - message:bbb716ef-ec65-4ede-b842-329eee7c4871
+  - message:assistant-msg-01a2980f-e9af-70a9-ac1e-c369076fbc16
+  - message:assistant-msg-76b305e8-2651-86e4-50b6-415b7b483854
+  - message:132cd124-91cd-4a30-a530-47511a6c0de5
+  - message:assistant-msg-99dc5bc1-9f11-6ec8-bc54-b5bf976448f9
+  - message:assistant-msg-c5769a9c-6e98-1f24-32ca-964e9c059fc5
+  measurement:
+    proxy_metric_id: silent_scheduled_stop_discovered_by_user_rate
+    success_criterion: Over the next 14 days from 2026-12-22, no scheduled line is reported as running or fixed before a real executed run and its delivered report are checked, any silently skipped line or completed but undelivered report is found and reported by Muse before the user asks, no detached monitor is called stable before it is seen polling several intervals after its launching run ended, no supervisor opens a second value-locking or non-overlapping unit from a stale local record while authoritative live state shows the previous unit still locked, and blocked or long-running delegated work is reported when it stops or changes stage and at least every 30 minutes in one stage, no retry or claim is reported as retrying or running again without a verified outbound attempt and response, a live lock owner and a reachable dependency path, and no waiting state rests on an unreconciled local trigger basis, so the user does not have to ask whether Muse is still working or whether a refill happened.
+    window_days: 14
+  needs_review: false
+  rationale: On 2026-12-16 at 01:38 WIB the user asked why there was no notification in two chats within seconds (5c6b4d7f and c550f171). The airdrop autopilot ticks had been silently skipped by scheduled task safety review since the last quest update on 2026-12-14, and the LONGYU hourly job had been skipped since 2026-12-12 even though a wording rewrite and a promised verification run were announced as the fix on 2026-12-15, because that verification run was itself cancelled and nobody checked its execution. A minimal replacement schedule created at the user's order (3095e768) then executed and claimed in its test run (assistant-msg-01a27b03). Skill search found automation_audit_ops, which audits configured automations in general, and canary_watch, which monitors deployed URLs, but neither covers proving Muse cron execution from run history, auditing sibling jobs after one silent skip, or replacing a job whose skip flag sticks to its identity. This skill records that execution proof method. On 2026-12-19 the same silent stop pattern moved into a detached 30 second monitor and its supervisor, where a stale session result record made the supervisor open a second escrow 50 session at 02:15 WIB while the first channel was still locked (assistant-msg-9246db17-ef54-4a07-b1d3-8e2f444579e7), the monitor died after one poll with no error recorded (assistant-msg-5921060a-6f9a-84de-6823-6c231875db43), and the root cause was the watchdog launching it in a way that killed it when the watchdog session ended about a minute later, fixed by full detachment and proven over 5 minutes 37 seconds of polls (assistant-msg-461af386-3fdf-f42b-0317-ddf4c9b4ca92), while machine restarts at about 03:10 and 05:00 WIB killed runners mid settle and left escrow locked (assistant-msg-5ffe49ae-d81e-0b1d-1e75-30f99216c944). The method therefore also requires full detachment proven after the launcher ends, error logging with dead-owner lock clearing, an authoritative live-state check before opening non-overlapping work, holding on live versus local disagreement, and a locked or half-settled check after restart. Later on 2026-12-19 execution alone still was not enough. A first Zulti run had executed and finished but its report never reached its chat, which the user surfaced by asking whether the night run was missed (fcc9ff9b) before Muse admitted delivery was the failed part (assistant-msg-01a28ba2). The same day long external guide work stopped at a security check after the user morning approvals and sat unreported until he asked whether Muse was still working at 18:34 WIB (edac927c and assistant-msg-01a28e15), and a long submit then ran about 53 minutes without an update until he asked again at 21:16 WIB (5343afe7 and assistant-msg-01a28ea9). The method therefore treats execution, handoff and delivery as separate states, verifies the delivered report in its destination chat, reports a blocked stop in the turn it happens, and gives stage or 30 minute progress updates during long work. On 2026-12-21 a refill the user expected had not happened and he asked whether Muse had not refilled (bbb716ef), because the recorded refill basis was incomplete against settled spend (assistant-msg-01a2980f). The claim was then reported as still retrying the faucet for over 10 minutes (assistant-msg-76b305e8) and, after the user asked again whether it was still refilling (132cd124), the cause proved to be a dead tunnel inherited by its own rebuild, so no claim had ever been sent (assistant-msg-99dc5bc1). After the restart was announced, the claim stalled silently again behind a stale lock file and never attempted the faucet until that was found and cleared (assistant-msg-c5769a9c). A live retry loop is therefore not attempt evidence, so this skill requires checking the last outbound attempt and response, lock owner liveness and dependency reachability before calling work retrying, reconciling trigger state against the authoritative record before calling it waiting, and verifying the first real attempt after a restart before calling it running again. The 14 day measurement restarts from 2026-12-22.
+  review_after: 2027-01-05T03:47:00+07:00
+  reviewed_at: 2026-12-22T03:47:00+07:00

@@ -1,0 +1,10 @@
+{
+  "channel": "Your Channel",
+  "duration": 24,
+  "scenes": [
+    {"text": "Why does rice in a rice cooker spoil so fast?", "sub": "It was cooked this morning"},
+    {"text": "Bacillus cereus bacteria survive the heat", "sub": "Its spores do not die while cooking"},
+    {"text": "Warm mode is a bacteria comfort zone", "sub": "40-60 degrees, bacteria multiply fast"},
+    {"text": "Do not keep it over 12 hours", "sub": "Or move it to the fridge once cool"}
+  ]
+}
