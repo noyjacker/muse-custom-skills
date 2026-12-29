@@ -30,6 +30,14 @@
 
 - Refuse to call a line healthy from execution alone when its reports are not arriving, and check the delivery target and routing before the next scheduled run repeats the loss.
 
+- Never deliver a generic refusal or a bare cannot help message as a scheduled run report. When a run cannot be reported in full, deliver a plain status instead with the run time, what was and was not done, whether anything was spent, signed or submitted, and when the next run or check happens, because a refusal tells the user nothing about whether work ran.
+
+- Treat a decision question in a worker report as owed delivery, not routine output. Deliver the question with its choices in the destination chat in the same turn, because a question recorded in a held record, tracking entry or worker report has not been shown to the user until a delivered message carries it.
+
+- Relay a held decision question neutrally even when the underlying item involves identity checks, trading, minting or another step reserved for the user. Reporting that the item is held, that nothing was done, and asking whether to work or skip it is not performing that step.
+
+- Reconcile owed decisions on later runs. When a held record or worker report carries an unanswered question with no delivered message behind it, show that question plainly once and say it was prepared earlier and not delivered, instead of assuming an earlier report reached the user. Leave a question that was delivered and is still unanswered alone.
+
 ## Report blocked and long-running work before silence does
 
 - Report a stop in the same turn it happens when delegated or long-running work halts at a security check, an approval gate or a manual step, naming the exact blocker, what was verified, what was not done and the one decision needed, instead of parking it silently for a later status question.
@@ -51,6 +59,86 @@
 - Reconcile the trigger state against the authoritative record before you call work waiting, such as settled spend behind a refill threshold, because an incomplete local basis silently suppresses the trigger while every status check still looks patient.
 
 - After you restart a stuck claim or retry, verify the first real attempt reaches the service and logs its response before you say it is running again, instead of announcing the restart and discovering the next silent stall from a user poll.
+
+- Check for a changed request format or SDK version before retrying a request that keeps drawing the same deterministic rejection, such as a busy or format refusal at the door. Compare the current SDK or API contract against the request the loop actually sends, send one probe in the corrected format, and back off on a rate limit answer instead of hammering the old format thousands of times.
+
+- Verify a peer or external claim about a format change against your own logs and SDK before you apply it, and scope the fix to the endpoint it belongs to. A flag that one HTTP endpoint now requires does not transfer to a signed on-chain transaction that has no such parameter, so name which path changed and which path did not in the report.
+
+## Back a notify promise with an independent watcher
+
+- Set up a watcher independent of the work itself, such as a scheduled check or hook that reads the process, log and authoritative state, before you promise to notify the user when long-running work succeeds, errors or settles. A detached script writing to its own log cannot report its own death, so the promise alone notifies nobody.
+
+- Verify the watcher actually runs and can reach the destination chat before you tell the user they will be notified, and name what it checks, how often, and the latest time a still running or died report will arrive even when no event happens.
+
+- Treat the work dying, stalling past its expected stage time, or producing an error line as a reportable event in the same check that finds it, instead of waiting for a success event that may never come.
+
+- Close the watcher only after the terminal event has been reported and verified delivered, and start a fresh watcher for any restarted run instead of assuming the closed one still covers it.
+
+## State cycle scope and the next state
+
+- State at the start whether an instruction means one cycle or a repeating loop, in the message that confirms the work. When the wording could mean either, name the interpretation you are running and what happens when the cycle ends, instead of letting the user discover the scope from silence after it stops.
+
+- End every terminal report for a cycle with the next state in the same message. Say either that the next cycle is already running or scheduled and when, or that nothing is running now, why it stopped, and the one choice that would continue it. A success report that omits the next state reads as still working and forces the user to poll.
+
+- Treat a completed cycle with nothing behind it as a reportable stop, not as quiet success, whenever a standing instruction, a watcher or the previous message led the user to expect repetition.
+
+## Keep a loop in its ordered phases
+
+- Persist the ordered phase sequence the user set, and the current phase, where the supervisor and any restart read them. A restart, repair or relaunch resumes that sequence and never defaults back to the first phase, because a loop that silently returns to an earlier phase undoes the order the user set.
+
+- Check the precondition of a phase against authoritative state before entering it. When the phase cannot succeed until another phase completes, skip straight to that other phase instead of burning a retry cap inside a phase that is deterministically impossible.
+
+- Keep a deterministic rejection distinct from a transient error. Retry only the transient kind, within a bound, and never let retrying a blocked phase starve the phase that would unblock it.
+
+- Verify the actual phase from the log or process after every restart or repair, and correct it before reporting the loop as running when it differs from the ordered sequence. Report the phase it is really in, not the phase it was told to be in.
+
+- Diagnose before relaunching on the second identical pre-transaction error. Compare the identifiers the work queries, such as model or endpoint names, against the current live list, because a delisted identifier fails every attempt the same way and relaunching the same shape only repeats the stop.
+
+## Run the exact parameters the user set
+
+- Treat every numeric parameter the user set for a loop, such as an amount, cap, range or minimum, as exact. Never add a buffer percentage, round up to the next tier or widen a range on your own judgement, even when the exact value just failed.
+
+- Report a failure at the exact parameter with the evidence, then ask before trying a different value. A failure at the user value is information the user decides on, not permission to substitute yours.
+
+- Name the parameter value actually used in every loop report, so drift from the ordered value is visible in the same message that reports the result.
+
+## Stop a loop that burns value on every failed attempt
+
+- Count consecutive failures that each cost value, such as a transaction fee burned on a failed open, and the cumulative amount burned since the last success. Name both numbers in every report while the loop is in that state.
+
+- Pause the attempts after the second identical costly failure and diagnose before the next attempt, instead of reporting each burn while the loop keeps sending. A known readable cause, such as a used nonce, a congested pool, full capacity or a stale offer, belongs in a pre-transaction gate that skips the attempt without sending, once that failure mode has been seen.
+
+- Pause first and ask second. Asking whether to continue or pause while the loop is still attempting is not a decision point, because more value burns while the user reads the question.
+
+- Treat a protective gate threshold, such as a pool pending limit or a queue limit installed to stop fee burns, as a parameter under the exact parameter rule. Installing a fix the user ordered, such as a tip or a longer transaction lifetime, does not authorize loosening a different gate in the same change. Keep the gate, report what the fix does inside it, and ask before widening any threshold or candidate set.
+
+- Verify a claimed burn from the balance change before reporting it, and correct the report in the same turn when the balance shows the transaction never landed and nothing was burned.
+
+## Count loop deaths and install the watchdog on the second one
+
+- Count how many times a detached loop or monitor has died in the current stretch and name the count and the cause in every revival report. A revival verified running is not a fix when the same cause, such as a machine restart killing every background process, will kill it again.
+
+- Install an independent watchdog that revives the loop and reports the death, or an equivalent supervisor that survives the cause, on the second death from the same cause and before you report the line repaired. Waiting for the user to ask why the loop keeps dying means the earlier revivals were reported as fixes they were not.
+
+- Prove the watchdog the same way as any repaired job above, including that a death it revives is reported to the destination chat, instead of announcing it from its schedule alone.
+
+- Check that a live loop is attempting eligible work, not only that it is alive. Read which candidates it actually checked in the last sessions and whether any of them could pass the ordered parameters, because a loop checking an ineligible candidate set first, such as the wrong tier or a set the ordered amount can never match, runs for hours with no possible success and reads as searching.
+
+- Report that state as blocked by candidate ordering or filtering, fix the order so eligible candidates are checked first, and verify the next session checks eligible candidates before you report the loop as searching again.
+
+## Report zero eligible candidates as blocked, not as waiting
+
+- Treat a session or check that finds zero candidates eligible under the ordered parameters as a blocked event to report in that same turn, never as a quiet no event state. Name the ordered value, the cheapest live value that would be eligible, and how many candidates are eligible at the ordered value, then offer the choice to change the parameter or wait, because a loop that can never match at the ordered value will otherwise run for days until the user asks why nothing happened.
+
+- Re-read the live floor or minimum that decides eligibility on each watch check instead of trusting the value from when the loop was set up, because that floor moves. A candidate set that was eligible yesterday proves nothing about today, and the report must compare the ordered value against the floor as it stands now.
+
+- Never promise to notify only on success or error while the current state cannot succeed. Give a heartbeat deadline instead, the latest time a still blocked report will arrive even when no event happens, and keep that promise with the independent watcher above.
+
+## Say whether a routine exists
+
+- State in the same report, when repeatable daily or periodic work is first done manually, whether a scheduled routine for it exists. When none exists, say so plainly and offer to create one with its time and destination chat, instead of letting a manual run read as a standing routine the user discovers is missing by asking whether the daily work is still being done.
+
+- Say which instance a newly created routine first covers. A routine starting tomorrow does not cover today, so do today's instance in the same turn or ask about it separately, and never report the routine as created in a way that implies today is handled.
 
 ## Audit siblings when one line stops silently
 

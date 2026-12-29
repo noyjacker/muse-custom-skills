@@ -1,0 +1,25 @@
+name: form_paste_file_link
+title: Form Paste File Link
+description: Verify a hosted file or image link will be accepted when pasted into a form field that fetches a URL, and use it whenever a logo, image or file URL is prepared for a form, listing or token card.
+category: Work and knowledge
+include_in_prompt: false
+amends:
+  skill: file_hosting
+  reviewed_revision: 7deea89396e2400a9c6a2c67d2db7dad2414e94ef3dc0e8407946b47342ddfab
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:e7bb6771-c13b-4c2e-9696-daa6ca35b716
+  - message:ba1ac2d1-7858-4f06-abb2-6439cdbd4550
+  - message:assistant-msg-01a2a801-8d9c-7918-a564-dc80ceb4c125
+  - message:878c9332-edf3-45ec-84c3-a6cbd0981d73
+  - message:assistant-msg-ab7ca3bf-e842-9589-06f6-a259d193166c
+  measurement:
+    proxy_metric_id: form_link_rejection_rate
+    success_criterion: Over 14 days from 2026-12-25, every file or image link prepared for pasting into a form is a direct file URL opened unauthenticated and verified for type and dimensions before it is sent, matches the form format and size limits read from the form or its error, and is durable when the destination stores the reference, with no user report of a broken or rejected link.
+    window_days: 14
+  needs_review: false
+  rationale: On 2026-12-24 a token logo was rejected by a form compressor at 1600 by 1600, a resized copy was still rejected (ba1ac2d1), and the hosted link then sent for the form logo field was broken for the user (878c9332), who had to ask for a link through another host before a verified direct image link was delivered (assistant-msg-ab7ca3bf). The shipped file hosting skill covers choosing a host and opening a link as the recipient, but not the form paste case where the field itself fetches the URL, enforces format and dimension limits, and may store the reference past a link expiry. This amendment adds reading the form limits before the first send, verifying a direct file URL unauthenticated for type and dimensions, and treating an expiring link as unfit when the destination stores the reference.
+  review_after: 2027-01-08T02:14:00+07:00
+  reviewed_at: 2026-12-25T02:14:00+07:00

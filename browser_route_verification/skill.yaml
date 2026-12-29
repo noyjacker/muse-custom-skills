@@ -1,0 +1,23 @@
+name: browser_route_verification
+title: Browser Route Verification
+description: Verify per site which browser can actually load, sign in and submit before recommending a VM, cloud or device browser route, and use it whenever a site is blank, captcha blocked, IP locked or bound to a session or wallet in one browser.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-eae771b8-7916-7705-2934-5a1973293a02
+  - message:assistant-msg-51844ce8-6992-fb15-8268-5aa353dac69b
+  - message:assistant-msg-01a29ec3-a756-7d22-bfb2-b926deeab62e
+  - message:636f38da-1159-41d2-a331-6f867c368b86
+  - message:assistant-msg-01a29ec4-ec01-7d4f-a9b6-6434fd9d759a
+  - message:assistant-msg-088bee87-ccf9-30b0-e031-257be0b09343
+  measurement:
+    proxy_metric_id: browser_route_contradiction_rate
+    success_criterion: Over 14 days from 2026-12-23, every browser route recommendation states the verified blocker and session or wallet binding per site, no device once then VM pattern is recommended before that site handoff is verified, no route flip contradicts the previous message without Muse naming the contradiction and new evidence first, and no work lands on a separate account after a browser disconnect or switch.
+    window_days: 14
+  needs_review: false
+  rationale: On 2026-12-22 three quest sites were verified blocked in the VM browser, one at a captcha on connect and two with pages not loading, while all three loaded on the user device browser (assistant-msg-eae771b8 and assistant-msg-51844ce8). Muse then described a device once to open the way then VM for routine work pattern as the usual best option (assistant-msg-01a29ec3) without verifying that any of the three sessions could transfer, and the user caught the contradiction with the blockers just reported (636f38da), which Muse then owned (assistant-msg-01a29ec4). The same night the unverified transfer assumptions kept failing, as the device browser disconnected and work landed in a cloud browser with no wallet extension and no existing sign in (assistant-msg-088bee87), and later checks found account binding, captcha per submit and IP lock constraints. Skill search found browser QA and live page checks but nothing covering per site route, session and wallet binding verification before recommending a browser. This skill requires that per site check, a verified handoff before any device once then VM recommendation, and naming any contradiction before flipping a route. The 14 day measurement starts 2026-12-23.
+  review_after: 2027-01-06T04:16:00+07:00
+  reviewed_at: 2026-12-23T04:16:00+07:00

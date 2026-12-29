@@ -14,6 +14,14 @@
 
 - Recheck the balance after each deduction and redo the remaining stage arithmetic before the next tap, because a single unexpected charge can make the original duration unaffordable. Stop and shorten or reroute before the next stage when the remainder no longer covers the render estimate.
 
+## Price a reward task against its generate cost
+
+- Compare the credit reward a task pays against the credit cost of the generate it requires before you put that task in a routine or run it, and show both numbers with the net. A task whose reward does not exceed its generate cost gains nothing however the panel labels it, so leave it out of the routine and run it only when the user orders that instance.
+
+- Stop before generating when the cost is not displayed, and treat a similar template or model price as a risk range rather than proof of this cost, because lookalike templates can price far apart. Generate once only on the user's explicit acceptance of that one credit risk, with no subscription, trial or payment step covered by that acceptance.
+
+- Record the actual cost, the reward and the net balance change after that one generate, and carry the measured net into the routine decision instead of retesting the same task each day to rediscover it.
+
 ## Write scene prompts that hold together
 
 - Repeat the exact appearance wording in every scene prompt, covering face, hairstyle and each clothing item word for word.
@@ -53,6 +61,20 @@
 - Offer short voice samples for the user to pick from when no chosen voice exists or the user says the voice sounds foreign.
 
 - Report the transcript result and the voice used with the delivered video, and state plainly what was muted and rebuilt.
+
+## Verify a repair on the frames before you call it fixed
+
+- Extract frames from the repaired clip at the exact moments the user named, such as a belly, hat, eye or chest defect, and view them with `muse.read` before you report any fix.
+
+- Compare each repaired frame against the same moment in the original clip. Report the defect as fixed only when the frames visibly differ in the way the user asked.
+
+- Name the clip duration and version you inspected in the delivery message, so the user can tell the file you checked from an earlier one with the same title.
+
+- Say plainly that the repair did not change the defect when the frames match the original, and offer the next route instead of delivering the same clip as improved. The user is not the quality check.
+
+- Hold any upload or posting of a repaired clip until the frame check passes, unless the user orders the upload anyway after hearing the result.
+
+- Take a continuity reference frame from the actual first clip of the series and verify it matches that clip opening before you hand it over. A frame from a later or different generation resets face, hair and outfit instead of holding them.
 
 ## Available connectors
 

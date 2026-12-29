@@ -1,0 +1,28 @@
+name: publish_verify_live_link
+title: Publish Verify Live Link
+description: Verify a social post or video upload actually went live with its native platform disclosure label set, and that a scheduler free plan covers the destination network, and use it whenever publishing through a third party scheduler or connector or recommending one for a network.
+category: Media
+include_in_prompt: false
+amends:
+  skill: social_publishing
+  reviewed_revision: 402987ca7d0be1b2dda784307ed8840883236c6039ed1eef283fa2cb9b404cb7
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-01a2ad16-8b3b-730a-9853-eb21b877fba6
+  - message:2451559b-3ee8-4dc5-93ce-ffcb6fd60e5a
+  - message:0caf21be-d68a-4aa4-979c-f40fa7258c3d
+  - message:assistant-msg-01a2b7cf-40fd-7c16-8b04-899b3c391048
+  - message:f0303216-ece7-4b13-8084-7b565cf3b32b
+  - message:assistant-msg-01a2b852-75ec-727d-8271-14ecb3fffba0
+  - message:4ceebbcd-2d1f-4a9c-97b2-f4f70f68d05a
+  - message:assistant-msg-01a2b85b-ece4-7b09-9f03-9a6c9511381e
+  measurement:
+    proxy_metric_id: false_publish_success_rate
+    success_criterion: Over 14 days from 2026-12-28, every post or upload reported as published has its returned public link opened unauthenticated and confirmed resolving to the actual post or playable video before success is reported, every scheduler recommendation verifies the free plan includes the exact destination network before a connect link is sent, and no upload batch retries against an exhausted quota, every post that needs a native platform disclosure such as an AI label has that label verified set in platform state before it is reported fully published, a route that cannot set the native label is surfaced in the approval preview with the upload then label or user uploads choice picked once and reused, and burned in text, a caption line or an account level label is never reported as the native label.
+    window_days: 14
+  needs_review: false
+  rationale: On 2026-12-25 a scheduler was recommended and connected for YouTube on the basis that its free plan allowed two connected accounts (assistant-msg-01a2ad16), but YouTube publishing turned out to be paid only, and other schedulers checked the same day were likewise paid only for the feature. Separately, three YouTube upload attempts that day were reported as successful with links that returned not found, because the connector could not read the chat file link used as the media source, and the daily quota was then exhausted (2451559b). The shipped social publishing skill says an accepted upload is not a published post and to read the post back, but it does not cover a third party connector returning success with a dead link, an unreadable media source behind that false success, or a free plan gating the destination network itself. This amendment adds verifying the plan covers the exact network before recommending or connecting, opening the returned public link unauthenticated before reporting success, confirming the connector can reach the media source first, and stopping retries on exhausted quota. It failed again on 2026-12-27 in the disclosure layer. A reel was reported live on Facebook and Instagram with the AI label stated as set (assistant-msg-01a2b7cf), but only burned in text and a caption line had been added, the native Instagram label was never set because the upload route has no such option, and Instagram blocked recommendation to non followers until the user added the native label to two videos himself after asking whether the label had been given at all (f0303216 and assistant-msg-01a2b852) and asking for no back and forth (4ceebbcd). The live link check passed while the post was still not fully published. This skill therefore checks native disclosure support in the upload route before upload, treats burned in text, caption lines and account level labels as lookalikes, surfaces a route that cannot set the label in the approval preview with a pick once choice, and reports native label state separately from the live link. The 14 day measurement restarts from 2026-12-28.
+  review_after: '2027-01-11T00:00:00+07:00'
+  reviewed_at: '2026-12-28T00:00:00+07:00'

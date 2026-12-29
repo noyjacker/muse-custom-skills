@@ -14,7 +14,17 @@
 
 - Remove a misclassified bounty from the free queue at once and report the correction with its actual per entrant fee, instead of letting the next run inherit the free label.
 
-- Name the singular field and its value in every free or paid report, so the classification can be checked from the report alone.
+- Name the singular field and its value in every free or paid report, including paid skip, free heavy and free light queue lines, so the classification can be checked from the report alone. Compact watch shorthand does not exempt a line, and a bare fee amount fails this rule even when the classification itself is right.
+
+- Put the field name in the group heading when several items share one compact line. Write a paid group as `BERBAYAR skip (entryFeeUsd): A 1.75, B 0.40` and a free queue group as `Gratis-ringan antrean (entryFeeUsd: null): A, B`.
+
+- Scan the delivered text once before you send it for a bare fee pattern and rewrite every hit into the group heading form, checking the compact new items clause at the end of a watch line by name rather than trusting the heading form used earlier in the same message. The exact forms `BERBAYAR, skip: Name (0.40)` and `BERBAYAR, skip (Name 0.50)` fail that scan and must never be sent, because the only paid skip form carries the field name before the colon, such as `BERBAYAR skip (entryFeeUsd): Name 0.40`, and any skip clause with a decimal amount and no `entryFeeUsd` before its first item gets rewritten whole rather than patched item by item.
+
+- Carry the field name verbatim into the delivered summary when you relay a worker watch report. Paraphrasing the worker value into a bare fee amount drops the evidence the naming rule exists to keep, and a summary line with no field name fails even when the worker report behind it was correct.
+
+- Store the `entryFeeUsd` value and the fetch time in the queue record at enqueue time. A queued item with no stored singular value is fee unknown, so label it unverified in every report and never call the queue free light while any item in it is unverified.
+
+- Audit the singular fee of every queued item on each watch run, not only the item nearest its deadline and not only at submit time. Remove any paid item the audit finds at once and report the correction, because a paid item left in the queue is reported as free light on every run until someone checks it.
 
 ## Anchor before you write
 
@@ -64,9 +74,7 @@
 
 - Record the exact flag text, the entry name and the step that raised it before you continue, because the flag itself cannot be disabled and the record is the audit trail for the run.
 
-- Continue the build or kit step after recording the flag instead of halting, because halting leaves a ready entry unsubmitted and the flag repeats on the next run.
-
-- Ask the user for approval for that entry only before you continue past its flag, because an approval for one repository does not transfer to another repository or to a later flag.
+- Ask the user for approval for that entry only, then continue the build or kit step past its flag instead of halting for good, because halting leaves a ready entry unsubmitted and the flag repeats on the next run, while an approval for one repository does not transfer to another repository or to a later flag.
 
 - Apply this continue rule only to build output and kit output, because a flag on a wallet spend, a signature or a post still needs its own preview and fresh explicit approval.
 
@@ -115,6 +123,16 @@
 - Compare the submitted code against the current listing first when the kit rejects an entry_link check on a rotating code entry, before you change anything else in the entry.
 
 - Record the code, the edition deadline and the time you checked the listing in the submission record so a later rejection can be traced to the edition that was actually submitted.
+
+## Hand over human tap steps with labelled links
+
+- Label every link in a handed over step as either the link the user taps or an agent private link the user does not need to open, and never send an agent API or JSON address as if it were a reading page. A raw data page with no label leaves the user asking whether their task is done or whether they must click again.
+
+- Name your own option by its exact title in the tap message when the page will show it beside another option, so the user can pick it without sending a screenshot to ask which one is yours. Relay any verbatim text the service asks you to pass on, then add that title line outside the quoted text.
+
+- Verify the user's choice from the source data after they tap, such as the service record or JSON field that states the final choice, instead of reading it from a screenshot alone. A screenshot can show a pre final state or be misread, so report the choice the source record carries and correct any earlier screenshot reading in the same message.
+
+- Close the tap step by stating plainly whether the user's part is finished and no further click is needed, or exactly what one tap remains and when the next step reaches them.
 
 ## Available connectors
 
